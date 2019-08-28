@@ -6,7 +6,7 @@ This was a small personal project meant mainly for learning experience, hopefull
 **Current status:** Project completed <br>
 **Project Architecture:** <br>
 `
-tests/  
+tests/  <br>
 etc/     ## CONFIG FILES
 wrapper/  ## MAINLY TO ABSTRACT PIPENV SHELL COMMAND FOR VIRTUAL ENVIRONMENT ACTIVATION
 ..
