@@ -1,8 +1,10 @@
 # Welcome to the RedditWallpaperBot wiki!
 This was a small personal project meant mainly for learning experience, hopefully it would of valuable use :) .
 
-**Current status:** Project completed
-**Project Architecture:**
+***
+
+**Current status:** Project completed <br>
+**Project Architecture:** <br>
 `
 tests/  
 etc/     ## CONFIG FILES
